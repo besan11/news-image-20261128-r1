@@ -53,7 +53,7 @@ ROWS = [
     {
         "n": 5, "city": "RIYADH",
         "headline": "Missile down over Riyadh",
-        "deck": "Cruise missile over the capital",
+        "deck": "Missile down; Sanaa hit in reply",
         "number": "15", "number_label": "WOUNDED IN SANAA STRIKES",
         "pill": "REPORTED", "scene": "missile",
         "region": "M. EAST", "field": "WAR",
@@ -63,7 +63,7 @@ ROWS = [
         "n": 6, "city": "GAZA CITY",
         "headline": "Two MSF staff killed in Gaza",
         "deck": "Army confirms it; WHO condemns",
-        "number": "17", "number_label": "MSF STAFF KILLED IN GAZA",
+        "number": "2 KILLED", "number_label": "MSF DEATH TOLL NOW 17",
         "pill": "OFFICIAL", "scene": "cross",
         "region": "M. EAST", "field": "WAR",
         "source": "France 24 / BBC",

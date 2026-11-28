@@ -48,10 +48,13 @@ limit 429; Z.ai 429 code 1305 overload).
    aimed at Riyadh and a ballistic missile in the south; Saudi strikes on
    Sanaa wound at least 15; third weapon type fired at the kingdom in
    72 hours. Sources: Africanews, Middle East Eye, The Hindu.
-6. **Gaza MSF** — Israeli strike on Friday night kills two MSF guards
-   outside a clinic in Gaza City; IDF confirms the strike and calls the
-   men Hamas members; WHO condemns; MSF's 17th staff member killed in
-   Gaza. Sources: France 24, BBC, Middle East Eye.
+6. **Gaza MSF** — Israeli drone strike on Friday night kills two MSF
+   watchmen (Moath Yousef Ali Sobeh and Ahmed Sofyan Mohammed Abu
+   Hassira) outside a clinic in Gaza City; IDF confirms the strike and
+   calls the men Hamas members, without evidence; WHO chief condemns it
+   as "outrageous and unacceptable"; the deaths bring MSF's Gaza death
+   toll since Oct 2023 to 17. Sources: MSF statement, Reuters, CNN,
+   France 24, BBC. First reported Sat 28 Nov (overnight MSF statement).
 7. **Myanmar wedding** — Airstrike on a wedding venue; witnesses say about
    20 dead including children; a rights group puts it at at least 21; the
    military is blamed. Sources: Al Jazeera, SCMP, The Hindu.
